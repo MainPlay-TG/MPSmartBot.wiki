@@ -1,1 +1,1 @@
-После списка страниц
+Разработчик: [MainPlay TG](https://t.me/MainPlay_TG)
